@@ -173,7 +173,8 @@
 	"dance_every": 2,
 	"gameover_intial_sound": null,
 	"flags": {
-		"customVocalsSuffix": "umbra"
+		"customVocalsSuffix": "umbra",
+		"isPixel": true
 	},
 	"scalableOffsets": true,
 	"gameover_confirm_sound": null,

@@ -1,0 +1,16 @@
+{
+    "songs": [
+        ["Danger Caros mix", "black", [179, 0, 255], "black", "Carosbrine ft. ???"],
+        ["Defeat Caros mix", "black", [179, 0, 255], "black", "UnwiFoxy"]
+    ],
+
+    "section": "CarosMix",
+
+    "storyName": "Caros Mixes",
+    "weekName": "Canciones del Carros",
+
+    "startUnlocked": true,
+	"hideStoryMode": true,
+	"hideFreeplay": false,
+	"currency": "pokedollar"
+}
