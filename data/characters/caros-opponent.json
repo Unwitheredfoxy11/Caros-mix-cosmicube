@@ -1,164 +1,95 @@
 {
-	"pausePortrait": "",
+	"pausePortrait": null,
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
-				0,
-				0
+				-38,
+				-23
 			],
-			"anim": "idle",
-			"fps": 12,
-			"name": "lid",
-			"indices": [
-				0,
-				1,
-				2,
-				3,
-				4,
-				5,
-				6,
-				7,
-				8,
-				9
-			]
-		},
-		{
-			"loop": false,
-			"offsets": [
-				-105,
-				3
-			],
-			"anim": "singRIGHT",
-			"fps": 12,
-			"name": "lle",
-			"indices": [
-				0,
-				1,
-				2,
-				3,
-				4,
-				5,
-				6,
-				7,
-				8,
-				9
-			]
-		},
-		{
-			"loop": false,
-			"offsets": [
-				-13,
-				111
-			],
-			"anim": "singUP",
-			"fps": 12,
-			"name": "lup",
-			"indices": [
-				0,
-				1,
-				2,
-				3,
-				4,
-				5,
-				6,
-				7,
-				8,
-				9
-			]
-		},
-		{
-			"loop": false,
-			"offsets": [
-				97,
-				-26
-			],
-			"anim": "singLEFT",
-			"fps": 12,
-			"name": "lri",
-			"indices": [
-				0,
-				1,
-				2,
-				3,
-				4,
-				5,
-				6,
-				7,
-				8,
-				9
-			]
-		},
-		{
-			"loop": false,
-			"offsets": [
-				-35,
-				-46
-			],
-			"anim": "singDOWN",
-			"fps": 12,
-			"name": "ldo",
-			"indices": [
-				0,
-				1,
-				2,
-				3,
-				4,
-				5,
-				6,
-				7,
-				8,
-				9
-			]
-		},
-		{
-			"loop": false,
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
 			"flipY": false,
+			"anim": "idle",
+			"loop": false,
+			"name": "enemyIdle"
+		},
+		{
 			"offsets": [
-				36,
-				40
+				-71,
+				-75
 			],
-			"anim": "hey",
-			"fps": 12,
-			"name": "lvpose",
-			"indices": [
-				0,
-				1,
-				2,
-				3,
-				4,
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "enemySingDown"
+		},
+		{
+			"offsets": [
+				-142,
+				-50
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "enemySingLeft"
+		},
+		{
+			"offsets": [
 				5,
-				6,
-				7,
-				8,
-				9
+				-71
 			],
-			"flipX": false
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "enemySingRight"
+		},
+		{
+			"offsets": [
+				-36,
+				53
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singUP",
+			"loop": false,
+			"name": "enemySingUp"
 		}
 	],
 	"no_antialiasing": false,
-	"image": "characters/CarosSpritemap",
+	"image": "characters/carosNewSpriteMap",
 	"position": [
-		-80,
-		110
+		-75,
+		75
 	],
 	"dance_every": 2,
 	"gameover_intial_sound": null,
-	"flags": {},
+	"flags": null,
 	"scalableOffsets": true,
 	"gameover_confirm_sound": null,
 	"healthicon": "caros",
 	"afterimages": true,
 	"gameover_character": null,
-	"vslice_sustains": false,
+	"vslice_sustains": true,
 	"flip_x": true,
 	"healthbar_colour": -11776,
 	"camera_position": [
-		90,
-		-70
+		0,
+		0
 	],
 	"gameover_loop_sound": null,
-	"sing_duration": 4,
+	"sing_duration": 6.1,
 	"scale": 0.8,
 	"_editor_isPlayer": false
 }

@@ -1,0 +1,260 @@
+{
+	"pausePortrait": "",
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			],
+			"name": "rid"
+		},
+		{
+			"offsets": [
+				52,
+				10
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			],
+			"name": "rle"
+		},
+		{
+			"offsets": [
+				22,
+				27
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			],
+			"name": "rup"
+		},
+		{
+			"offsets": [
+				-74,
+				-12
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			],
+			"name": "rri"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				81,
+				101
+			],
+			"anim": "singLEFTmiss",
+			"fps": 12,
+			"name": "lmiss",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-93,
+				94
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 12,
+			"name": "rmiss",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-40,
+				106
+			],
+			"anim": "singUPmiss",
+			"fps": 12,
+			"name": "umiss",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		},
+		{
+			"offsets": [
+				13,
+				-63
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			],
+			"name": "rdo"
+		},
+		{
+			"offsets": [
+				18,
+				45
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWNmiss",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			],
+			"name": "dmiss"
+		},
+		{
+			"offsets": [
+				-25,
+				32
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 12,
+			"anim": "hey",
+			"flipX": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			],
+			"name": "rvpose"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/CarosMap",
+	"position": [
+		-40,
+		100
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": "caros_loss_sfx",
+	"flags": {
+		"variants": {
+			"pixel": "caros-pixel",
+			"windy": "carosBlow",
+			"retro": "caros-old"
+		},
+		"ghost": true,
+		"customVocalsSuffix": "caros"
+	},
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "caros",
+	"afterimages": true,
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colour": -11776,
+	"camera_position": [
+		-10,
+		50
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 4,
+	"scale": 0.8,
+	"_editor_isPlayer": true
+}

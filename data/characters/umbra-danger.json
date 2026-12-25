@@ -3,60 +3,9 @@
 	"animations": [
 		{
 			"offsets": [
-				-128,
-				6
-			],
-			"loop": false,
-			"fps": 12,
-			"anim": "sad",
-			"indices": [
-				0,
-				1,
-				2,
-				3,
-				4,
-				5,
-				6,
-				7,
-				8,
-				9
-			],
-			"name": "miss"
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "danceRight",
-			"fps": 12,
-			"name": "DangerId",
-			"indices": [
-				10,
-				11,
-				12,
-				13,
-				14,
-				15,
-				16,
-				17,
-				18,
-				19
-			],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
 				-21,
 				11
 			],
-			"anim": "cheer",
-			"fps": 12,
-			"name": "DangerVpose",
 			"indices": [
 				0,
 				1,
@@ -69,31 +18,12 @@
 				8,
 				9
 			],
-			"flipX": false
-		},
-		{
-			"loop": false,
+			"fps": 12,
+			"flipX": false,
 			"flipY": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "danceLeft",
-			"fps": 12,
-			"name": "DangerId",
-			"indices": [
-				0,
-				1,
-				2,
-				3,
-				4,
-				5,
-				6,
-				7,
-				8,
-				9
-			],
-			"flipX": false
+			"anim": "cheer",
+			"loop": false,
+			"name": "Danger/DangerVpose"
 		},
 		{
 			"offsets": [
@@ -109,7 +39,7 @@
 			"flipY": false,
 			"anim": "cheer-loop",
 			"loop": true,
-			"name": "DangerVpose"
+			"name": "Danger/DangerVpose"
 		},
 		{
 			"offsets": [
@@ -125,7 +55,31 @@
 			"flipY": false,
 			"anim": "danceLeft-loop",
 			"loop": true,
-			"name": "DangerId"
+			"name": "Danger/DangerId"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			],
+			"fps": 12,
+			"flipX": false,
+			"flipY": false,
+			"anim": "danceLeft",
+			"loop": false,
+			"name": "Danger/DangerId"
 		},
 		{
 			"offsets": [
@@ -141,14 +95,62 @@
 			"flipY": false,
 			"anim": "danceRight-loop",
 			"loop": true,
-			"name": "DangerId"
+			"name": "Danger/DangerId"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19
+			],
+			"fps": 12,
+			"flipX": false,
+			"flipY": false,
+			"anim": "danceRight",
+			"loop": false,
+			"name": "Danger/DangerId"
+		},
+		{
+			"offsets": [
+				-128,
+				6
+			],
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			],
+			"fps": 12,
+			"flipX": false,
+			"flipY": false,
+			"anim": "sad",
+			"loop": false,
+			"name": "Danger/miss"
 		}
 	],
 	"no_antialiasing": false,
-	"image": "characters/Umbra_Danger",
+	"image": "characters/umbra-danger",
 	"position": [
-		-10,
-		-320
+		-80,
+		-330
 	],
 	"dance_every": 1,
 	"gameover_intial_sound": null,
